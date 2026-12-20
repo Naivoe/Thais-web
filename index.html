@@ -203,7 +203,7 @@ header:not(.solid) .nav nav a,header:not(.solid) .burger{color:var(--papel)}
 .m-step p{color:var(--tinta);font-size:19px;max-width:28em}
 .m-step ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .m-step li{background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
-@media(max-width:900px){.m-g{grid-template-columns:1fr}.m-stick{position:sticky;top:76px;height:auto;flex-direction:row;gap:16px;background:var(--papel);padding:10px 0;z-index:2;justify-content:flex-start}.m-stick svg{height:90px}.m-stick .pct{font-size:40px}.m-steps{padding:0}.m-step{min-height:auto;padding:40px 0;opacity:1}}
+@media(max-width:900px){#hdr.hide~#top .m-stick{top:0}.m-stick{margin:0 -24px}.m-stick::after{content:"";position:absolute;left:0;right:0;top:100%;height:64px;background:linear-gradient(var(--papel) 15%,#FBF7F2cc 45%,#FBF7F200);pointer-events:none}.m-g{grid-template-columns:1fr}.m-stick{position:sticky;top:76px;transition:top .4s var(--ease);height:auto;flex-direction:row;gap:16px;background:var(--papel);padding:10px 0;z-index:2;justify-content:flex-start;padding-left:24px;padding-right:24px}.m-stick svg{height:90px}.m-stick .pct{font-size:40px}.m-steps{padding:0}.m-step{min-height:auto;padding:40px 0;opacity:1}}
 
 /* servicios */
 .svc-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:46px}
@@ -506,7 +506,7 @@ footer{background:var(--ber);color:var(--atar);padding:50px 0 40px;font-size:15p
       <div class="m-stick" aria-hidden="true">
         <svg viewBox="0 0 120 170">
           <defs><clipPath id="mc"><path d="M18 20 L102 20 L92 156 Q91 162 85 162 L35 162 Q29 162 28 156 Z"/></clipPath></defs>
-          <rect id="mfill" clip-path="url(#mc)" x="0" y="162" width="120" height="170" fill="#FF7366"/>
+          <g clip-path="url(#mc)"><rect id="mfill" x="0" y="20" width="120" height="160" fill="#FF7366" style="transform:translateY(142px)"/></g>
           <path d="M18 20 L102 20 L92 156 Q91 162 85 162 L35 162 Q29 162 28 156 Z" fill="none" stroke="#2E2233" stroke-width="4" stroke-linejoin="round"/>
         </svg>
         <div class="pct"><span id="mpct">0</span>%<small id="mword"></small></div>
@@ -811,8 +811,9 @@ $('msteps').innerHTML=S.map((s,i)=>`<div class="m-step"><span class="n">${i+1}.<
 const steps=[...document.querySelectorAll('.m-step')],mfill=$('mfill'),mpct=$('mpct'),mword=$('mword');
 let shown=-1;
 function method(){const c=innerHeight*.55;let k=0;steps.forEach((s,i)=>{const r=s.getBoundingClientRect();if(r.top<c)k=i+1;s.classList.toggle('on',r.top<c&&r.bottom>innerHeight*.2)});
- if(k!==shown){shown=k;const p=k*25;mpct.textContent=p;mword.textContent=W[k];mfill.setAttribute('y',162-142*k/4)}}
-if(!RM)mfill.style.transition='y .8s cubic-bezier(.2,.8,.2,1)';
+ if(k!==shown){const from=shown<0?0:shown*25;shown=k;const p=k*25;mword.textContent=W[k];mfill.style.transform='translateY('+(142-142*k/4)+'px)';countTo(from,p)}}
+let cRaf=0;function countTo(a,b){cancelAnimationFrame(cRaf);if(RM||a===b){mpct.textContent=b;return}const t0=performance.now(),d=800;const f=t=>{const q=Math.min(1,(t-t0)/d),e=1-Math.pow(1-q,3);mpct.textContent=Math.round(a+(b-a)*e);if(q<1)cRaf=requestAnimationFrame(f)};cRaf=requestAnimationFrame(f)}
+if(!RM)mfill.style.transition='transform .9s cubic-bezier(.2,.8,.2,1)';
 
 // fotos de producto
 const P=['ret-hamburguesa-papel-roto','ret-joyas-espejo','ret-cuchillo-queso','ret-hamburguesa-mostaza-gota','ret-joyas-negro'];
