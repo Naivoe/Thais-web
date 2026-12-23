@@ -267,6 +267,12 @@ header:not(.solid) .nav nav a,header:not(.solid) .burger{color:var(--papel)}
 .ab-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .about-pg .btn-o{color:var(--ber)}
 .legal{max-width:760px}
+.legal .upd{font-size:14px;margin:-6px 0 0}
+.legal dl.lg{display:grid;grid-template-columns:200px 1fr;gap:0;margin:18px 0;border-top:1px solid #2E22331f}
+.legal dl.lg dt,.legal dl.lg dd{margin:0;padding:12px 0;border-bottom:1px solid #2E22331f}
+.legal dl.lg dt{font-weight:700;color:var(--ber);padding-right:16px}
+.legal dl.lg dd{color:var(--tinta)}
+@media(max-width:600px){.legal dl.lg{grid-template-columns:1fr}.legal dl.lg dt{border-bottom:0;padding-bottom:2px}.legal dl.lg dd{padding-top:0}}
 .legal h2{font-size:clamp(24px,2.6vw,30px);margin:46px 0 14px}
 .legal p,.legal li{color:var(--tinta)}
 .legal b{color:var(--ber)}
@@ -696,25 +702,37 @@ footer{background:var(--ber);color:var(--atar);padding:50px 0 40px;font-size:15p
   <div class="wrap legal">
     <div class="kicker">Información legal</div>
     <h1 class="ab-h">Aviso legal y privacidad</h1>
+    <p class="upd">Última actualización: diciembre de 2026</p>
 
-    <h2>Aviso legal</h2>
-    <ul>
-      <li><b>Titular:</b> Thais Mirlei (Ateliê Mirlei)</li>
-      <li><b>Domicilio:</b> Huétor Vega, Granada (España)</li>
-      <li><b>Email:</b> <a href="mailto:ateliemirlei@gmail.com">ateliemirlei@gmail.com</a></li>
-    </ul>
+    <h2>1. Aviso legal</h2>
+    <p>Información sobre el titular de este sitio web, de acuerdo con la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE):</p>
+    <dl class="lg">
+      <dt>Titular</dt><dd>Thais Mirlei</dd>
+      <dt>Nombre comercial</dt><dd>Ateliê Mirlei</dd>
+      <dt>Domicilio</dt><dd>Huétor Vega, Granada (España)</dd>
+      <dt>Correo electrónico</dt><dd><a href="mailto:ateliemirlei@gmail.com">ateliemirlei@gmail.com</a></dd>
+      <dt>Sitio web</dt><dd>thaismirlei.com</dd>
+    </dl>
 
-    <h2>Privacidad</h2>
-    <p><b>Quién trata tus datos.</b> Thais Mirlei (Ateliê Mirlei), con los datos de contacto indicados arriba.</p>
-    <p><b>Qué datos y para qué.</b> Los datos que nos envías por el formulario (nombre, email, teléfono si lo indicas y tu mensaje), solo para responderte.</p>
-    <p><b>Base legal.</b> Tu consentimiento al enviarnos el mensaje.</p>
-    <p><b>Cuánto tiempo.</b> El necesario para responderte, salvo que la ley obligue a guardarlos más tiempo.</p>
-    <p><b>Destinatarios.</b> No se ceden a terceros. El formulario se envía a través de Formspree, que puede tratar los datos fuera de la Unión Europea con las garantías previstas en el RGPD.</p>
-    <p><b>Tus derechos.</b> Puedes acceder, rectificar o suprimir tus datos, oponerte a su tratamiento, limitarlo, pedir su portabilidad o retirar tu consentimiento escribiendo a <a href="mailto:ateliemirlei@gmail.com">ateliemirlei@gmail.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+    <h2>2. Política de privacidad</h2>
+    <p>De acuerdo con el Reglamento (UE) 2016/679, General de Protección de Datos (RGPD), y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), te informamos de cómo tratamos tus datos:</p>
+    <dl class="lg">
+      <dt>Responsable</dt><dd>Thais Mirlei (Ateliê Mirlei), con los datos de contacto indicados en el aviso legal.</dd>
+      <dt>Datos que tratamos</dt><dd>Los que nos envías por el formulario de contacto (nombre, correo electrónico, teléfono si lo indicas, servicios que marcas y tu mensaje) o por WhatsApp.</dd>
+      <dt>Finalidad</dt><dd>Responder a tu consulta y, si lo pides, prepararte una propuesta.</dd>
+      <dt>Legitimación</dt><dd>Tu consentimiento, al enviarnos el mensaje (artículo 6.1.a del RGPD).</dd>
+      <dt>Conservación</dt><dd>El tiempo necesario para atender tu consulta, salvo que la ley obligue a conservarlos más tiempo.</dd>
+      <dt>Destinatarios</dt><dd>No cedemos tus datos a terceros, salvo obligación legal. El formulario se gestiona a través de Formspree, que actúa como encargado del tratamiento y puede tratar los datos fuera del Espacio Económico Europeo con las garantías previstas en el RGPD. Si nos escribes por WhatsApp, también se aplica la política de privacidad de WhatsApp.</dd>
+      <dt>Derechos</dt><dd>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad (artículos 15 a 22 del RGPD), y retirar tu consentimiento en cualquier momento, escribiendo a <a href="mailto:ateliemirlei@gmail.com">ateliemirlei@gmail.com</a>. Si consideras que no hemos tratado bien tus datos, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>).</dd>
+    </dl>
 
-    <h2>Cookies</h2>
-    <p>Esta web solo usa cookies de análisis de Google Analytics, y solo si las aceptas. Sirven para saber cuántas personas visitan la web y qué páginas ven. Son las cookies <i>_ga</i> y <i>_ga_*</i>, de Google, y duran hasta 2 años.</p>
-    <p>Puedes cambiar tu elección cuando quieras en <button type="button" class="lnk" data-cookies>Preferencias de cookies</button>.</p>
+    <h2>3. Política de cookies</h2>
+    <p>Conforme al artículo 22.2 de la LSSI-CE, solo instalamos cookies que no sean necesarias si nos das tu consentimiento.</p>
+    <dl class="lg">
+      <dt>Cookies de análisis</dt><dd>Google Analytics (Google): cookies <i>_ga</i> y <i>_ga_*</i>. Sirven para saber, de forma agregada, cuántas personas visitan la web y qué páginas ven. Duran hasta 2 años y solo se instalan si las aceptas.</dd>
+      <dt>Preferencia de cookies</dt><dd>Guardamos en tu navegador si aceptaste o rechazaste las cookies, para no volver a preguntarte. Es necesaria para respetar tu elección.</dd>
+    </dl>
+    <p>Puedes cambiar tu elección cuando quieras en <button type="button" class="lnk" data-cookies>Preferencias de cookies</button>, o borrar las cookies desde la configuración de tu navegador.</p>
 
     <div class="ab-cta"><a class="btn btn-o" href="#top">Volver al inicio</a></div>
   </div>
