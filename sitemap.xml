@@ -4,6 +4,7 @@
     <loc>https://ateliemirlei.com/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://ateliemirlei.com/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://ateliemirlei.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ateliemirlei.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliemirlei.com/"/>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -11,6 +12,15 @@
     <loc>https://ateliemirlei.com/pt/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://ateliemirlei.com/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://ateliemirlei.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ateliemirlei.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliemirlei.com/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ateliemirlei.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ateliemirlei.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://ateliemirlei.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ateliemirlei.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliemirlei.com/"/>
     <lastmod>2026-12-29</lastmod>
   </url>
