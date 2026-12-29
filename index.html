@@ -6,11 +6,15 @@
 <title>Ateliê Mirlei · Estrategia de marca y contenido para negocios que quieren crecer</title>
 <meta name="description" content="Estrategia de marca, contenido, web y fotografía de producto para negocios que quieren que se les entienda y se les elija.">
 <link rel="canonical" href="https://ateliemirlei.com/">
+<link rel="alternate" hreflang="es" href="https://ateliemirlei.com/">
+<link rel="alternate" hreflang="pt" href="https://ateliemirlei.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://ateliemirlei.com/">
 <link rel="icon" type="image/svg+xml" href="rodaja.svg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ateliê Mirlei · Marcas con sabor propio">
 <meta property="og:description" content="Estrategia de marca y de contenido pensada desde tu negocio.">
 <meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:image" content="https://ateliemirlei.com/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -89,6 +93,17 @@ header:not(.solid) .nav nav a,header:not(.solid) .burger{color:var(--papel)}
  header .nav nav.open .nav-cta{display:block;color:var(--goi2);font-weight:700}
  .nav nav.open{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--papel);padding:16px 24px 24px;gap:4px;box-shadow:0 20px 30px #2E22331a}
  header .nav nav.open a{color:var(--ber);padding:10px 0;font-size:19px}}
+
+/* selector de idioma */
+.lang{display:flex;gap:2px;margin-left:4px}
+.lang a{display:grid;place-items:center;min-width:34px;height:44px;font:700 14px var(--b);text-decoration:none;color:var(--ber);opacity:.72;transition:opacity .25s}
+.lang a span{border-bottom:3px solid transparent;padding:2px 0}
+.lang a:hover,.lang a[aria-current]{opacity:1}
+.lang a[aria-current] span{border-color:var(--goi)}
+header:not(.solid) .lang a{color:var(--papel)}
+@media(max-width:900px){.lang{margin-left:auto}.lang+.btn+.burger{margin-left:0}}
+@media(min-width:901px) and (max-width:1120px){.nav{gap:16px}.nav nav{gap:16px;font-size:14px}.nav .btn{padding:8px 16px;font-size:14px}.lang a{min-width:30px}}
+@media(max-width:360px){.nav{gap:10px}.nav .logo img{height:50px}}
 
 /* hero */
 .hero{min-height:min(100svh,940px);display:flex;flex-direction:column;justify-content:center;padding:130px 0 0;overflow:hidden}
@@ -408,6 +423,7 @@ footer{background:var(--ber);color:var(--atar);padding:50px 0 40px;font-size:15p
 .ab-ph{margin-top:46px}
 @media(max-width:900px){.ab-g{grid-template-columns:210px 1fr;gap:40px}.ab-ph{max-width:none;margin-top:40px}.ab-ph::before{inset:16px -10px -10px 16px;border-radius:22px}.ab-ph img{border-radius:22px}}
 @media(max-width:600px){.ab-g{display:block}.ab-ph{float:right;width:112px;margin:2px 6px 14px 14px}.ab-ph::before{inset:10px -6px -6px 10px;border-radius:16px}.ab-ph img{border-radius:16px}.ab-tx .sub{clear:both}}
+@media(prefers-reduced-motion:reduce){.hero h1{opacity:1}}
 </style>
 </head>
 <body>
@@ -422,6 +438,7 @@ footer{background:var(--ber);color:var(--atar);padding:50px 0 40px;font-size:15p
       <a href="#quien-hay-detras">Quién hay detrás</a>
       <a class="nav-cta" href="#contacto">Escríbenos</a>
     </nav>
+    <div class="lang" role="group" aria-label="Idioma"><a href="./" lang="es" hreflang="es" aria-label="Español" aria-current="page"><span>ES</span></a><a href="pt/" lang="pt-BR" hreflang="pt" aria-label="Português"><span>PT</span></a></div>
     <a class="btn btn-g" href="#contacto">Escríbenos</a>
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
@@ -540,13 +557,13 @@ footer{background:var(--ber);color:var(--atar);padding:50px 0 40px;font-size:15p
         <span class="stage-l">Que se reconozca</span>
         <h3>Redes sociales coherentes</h3>
         <p>Una marca que se reconoce en todas partes, con la misma imagen y el mismo mensaje.</p>
-        <ul><li>Gestión de redes con calendario</li><li>Imagen y mensaje unificados en todos los canales</li><li>Contenido detrás de las cámaras, para generar cercanía</li><li>Piezas y vídeo</li></ul>
+        <ul><li>Gestión de redes sociales</li><li>Imagen y mensaje unificados en todos los canales</li><li>Contenido que genera cercanía</li><li>Piezas y vídeo</li></ul>
       </div>
       <div class="svc rv" style="--d:1">
         <span class="stage-l">Que hablen tus clientes</span>
         <h3>Confianza y opiniones de clientes</h3>
         <p>Que quien te descubre vea que otros ya confían en ti.</p>
-        <ul><li>Ficha de Google y reseñas</li><li>Cómo preparar y contar casos de éxito</li><li>Opiniones de clientes</li><li>Relación con clientes estratégicos</li></ul>
+        <ul><li>Ficha de Google y reseñas</li><li>Casos de éxito</li><li>Opiniones de clientes</li><li>Relación con clientes estratégicos</li></ul>
       </div>
       <div class="svc rv" style="--d:2">
         <span class="stage-l">Que reserven fácil</span>
@@ -565,7 +582,7 @@ footer{background:var(--ber);color:var(--atar);padding:50px 0 40px;font-size:15p
       <div class="svc rv" style="--d:2">
         <span class="stage-l">Que cruce fronteras</span>
         <h3>Mercados internacionales y coordinación</h3>
-        <p>Llevamos tu marca a otros idiomas y países, y coordinamos el proyecto para que todo avance en orden.</p>
+        <p>Tu marca llega a nuevos países sin perder su esencia.</p>
         <ul><li>Traducción y adaptación de materiales (español, portugués e inglés)</li><li>Acciones entre países y nuevos mercados</li><li>Coordinación de proyectos y proveedores</li></ul>
       </div>
     </div>
@@ -792,6 +809,9 @@ const menu=$('menu'),bur=$('burger');
 bur.addEventListener('click',()=>{const o=menu.classList.toggle('open');bur.setAttribute('aria-expanded',o);hdr.classList.add('solid')});
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');bur.setAttribute('aria-expanded',false)}));
 
+// idioma: al cambiar, se mantiene la página que se estaba viendo
+document.querySelectorAll('.lang a').forEach(a=>a.addEventListener('click',()=>{a.hash=location.hash}));
+
 // palabra que rota
 const rs=[...$('rot').children];let ri=0;
 if(!RM)setInterval(()=>{rs[ri].className='off';ri=(ri+1)%rs.length;rs.forEach((s,i)=>{if(i!==ri&&s.className!=='off')s.className=''});rs[ri].className='on';setTimeout(()=>rs.forEach((s,i)=>{if(i!==ri)s.className=''}),500)},2400);
@@ -810,21 +830,21 @@ setB(0);addEventListener('resize',()=>setB(sw[1].getAttribute('aria-pressed')===
 
 // objetivo -> cómo lo planteamos
 const G=[
-{k:'Atraer clientes',msg:'Qué te hace diferente y por qué elegirte, en una frase clara.',ch:['Ficha de Google','Web clara','Redes coherentes'],paso:'Revisamos cómo te encuentran hoy en Google y en redes, y qué ve primero tu cliente.'},
-{k:'Lanzar algo nuevo',msg:'Qué cambia para tu cliente con esta novedad, en una sola frase.',ch:['Fotos de producto','Web o reservas','Redes'],paso:'Definimos el mensaje del lanzamiento y el calendario de las semanas previas.'},
-{k:'Que confíen en ti',msg:'Quién está detrás, cómo trabajas y por qué cumples lo que prometes.',ch:['Reseñas en Google','Casos de clientes','Detrás de las cámaras'],paso:'Reunimos lo que ya dicen tus clientes y lo preparamos como opiniones y casos que se puedan enseñar.'},
-{k:'Llegar a otro país',msg:'Tu propuesta adaptada al idioma y a la cultura del nuevo mercado.',ch:['Materiales traducidos','Web en varios idiomas','Acciones en el país'],paso:'Revisamos qué materiales hay que adaptar y por qué canales empezar en el nuevo país.'}];
+{k:'Atraer clientes',msg:'Qué te hace diferente y por qué elegirte.',ch:['Ficha de Google','Web clara','Redes coherentes'],paso:'Aparecer justo cuando alguien busca lo que ofreces.'},
+{k:'Lanzar algo nuevo',msg:'Qué cambia para tu cliente con esta novedad.',ch:['Fotos de producto','Web o reservas','Redes'],paso:'Que tu novedad no pase desapercibida.'},
+{k:'Que confíen en ti',msg:'Quién está detrás, cómo trabajas y por qué cumples lo que prometes.',ch:['Reseñas en Google','Casos de clientes','Detrás de las cámaras'],paso:'Que la satisfacción de tus clientes sea tu mejor argumento.'},
+{k:'Llegar a otro país',msg:'Tu propuesta adaptada al idioma y a la cultura del nuevo mercado.',ch:['Materiales traducidos','Web en varios idiomas','Acciones en el país'],paso:'Conquistar un nuevo público sin perder la esencia de tu marca.'}];
 const goals=$('goals'),flow=$('flow');
 goals.innerHTML=G.map((g,i)=>`<button type="button" class="goal" aria-pressed="${i===0}">${g.k}</button>`).join('');
 const setG=i=>{const g=G[i];[...goals.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
- flow.innerHTML=[['Mensaje','Lo que decimos',`<p>${g.msg}</p>`,''],['Canales','Dónde se ve',`<div class="ch">${g.ch.map(c=>`<span>${c}</span>`).join('')}</div>`,''],['Por dónde empezamos','Primer paso',`<p>${g.paso}</p>`,'kpi']].map(n=>`<div class="node ${n[3]}"><span class="lbl">${n[0]}</span><h4>${n[1]}</h4>${n[2]}</div>`).join('');
+ flow.innerHTML=[['Mensaje','Lo que decimos',`<p>${g.msg}</p>`,''],['Canales','Dónde se ve',`<div class="ch">${g.ch.map(c=>`<span>${c}</span>`).join('')}</div>`,''],['Resultado','Adónde queremos llegar',`<p>${g.paso}</p>`,'kpi']].map(n=>`<div class="node ${n[3]}"><span class="lbl">${n[0]}</span><h4>${n[1]}</h4>${n[2]}</div>`).join('');
  [...flow.children].forEach((n,j)=>RM?n.classList.add('in'):setTimeout(()=>n.classList.add('in'),80+j*140))};
 [...goals.children].forEach((b,i)=>b.addEventListener('click',()=>setG(i)));
 
 // método: el vaso se llena con el scroll
-const S=[['Te escuchamos','Hablamos de tu negocio y miramos cómo te ve hoy tu cliente: tu web, Google, tus redes y tu competencia.',['Conversación','Lo que ve tu cliente','Tu competencia']],['Ponemos orden','Decidimos qué te hace diferente, qué decir y por dónde empezar.',['Qué te diferencia','Tu mensaje','Prioridades']],['Lo hacemos','Creamos lo acordado (web, contenido, fotos o materiales) con una imagen que se reconoce.',['Web','Contenido','Fotos y materiales']],['Revisamos y ajustamos','Revisamos contigo qué está funcionando y ajustamos el rumbo cada mes.',['Revisión','Informe','Ajustes']]];
+const S=[['Te escuchamos','Todo empieza por entender tu negocio y adónde quieres llegar.',[]],['Ponemos orden','Las ideas se ordenan y tu marca gana dirección.',[]],['Creamos','Tu marca toma forma y se reconoce a primera vista.',[]],['Te acompañamos','Seguimos a tu lado para que tu marca siga creciendo.',[]]];
 const W=['','vamos','bien','casi','¡lleno!'];
-$('msteps').innerHTML=S.map((s,i)=>`<div class="m-step"><span class="n">${i+1}.</span><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('msteps').innerHTML=S.map((s,i)=>`<div class="m-step"><span class="n">${i+1}.</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 const steps=[...document.querySelectorAll('.m-step')],mfill=$('mfill'),mpct=$('mpct'),mword=$('mword');
 let shown=-1;
 function method(){const c=innerHeight*.55;let k=0;steps.forEach((s,i)=>{const r=s.getBoundingClientRect();if(r.top<c)k=i+1;s.classList.toggle('on',r.top<c&&r.bottom>innerHeight*.2)});
@@ -847,7 +867,7 @@ lb.addEventListener('click',e=>{if(e.target===lb)close()});
 document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
 
 // faq
-const F=[['¿Solo hacéis redes sociales?','No. Primero entendemos tu negocio y después hacemos lo que haga falta: web, redes, ficha de Google, fotos de producto o materiales, todo con el mismo mensaje.'],['¿Cuánto tiempo tengo que dedicar yo?','Poco. Al principio, una conversación para conocer tu negocio. Después solo revisas y apruebas lo que preparamos.'],['¿Funciona para mi tipo de negocio?','Sí. Trabajamos con negocios locales, como tiendas, restaurantes, alquileres o servicios, y también con empresas B2B que venden a otras empresas. Empezamos siempre con una conversación y, si no podemos ayudarte, te lo decimos.'],['¿Podéis ayudarme a llevar mi marca a otro país?','Sí. Tenemos experiencia con marcas internacionales: adaptamos tu mensaje y tus materiales al nuevo país y coordinamos los primeros pasos contigo.'],['¿Cuánto cuesta?','Trabajamos con negocios de todos los tamaños. Primero conocemos tus retos y tus objetivos y, a partir de ahí, te enviamos un presupuesto a medida, con lo que necesitas.']];
+const F=[['¿Solo hacéis redes sociales?','No. Primero entendemos tu negocio y después hacemos lo que haga falta: web, redes, ficha de Google, fotos de producto o materiales, todo con el mismo mensaje.'],['¿Cuánto tiempo tengo que dedicar yo?','Poco. Al principio, una conversación para conocer tu negocio. Después solo revisas y apruebas lo que preparamos.'],['¿Funciona para mi tipo de negocio?','Sí. Trabajamos con negocios locales, como tiendas, restaurantes, alquileres o servicios, y también con empresas B2B que venden a otras empresas. Empezamos siempre con una conversación y, si no podemos ayudarte, te lo decimos.'],['¿Podéis ayudarme a llevar mi marca a otro país?','Sí. Tenemos experiencia con marcas internacionales y adaptamos tu mensaje y tus materiales al idioma y a la cultura del nuevo país.'],['¿Cuánto cuesta?','Trabajamos con negocios de todos los tamaños. Conocemos tus retos y tus objetivos y te enviamos un presupuesto a medida.']];
 $('faq').innerHTML=F.map(f=>`<details><summary>${f[0]}<i></i></summary><p>${f[1]}</p></details>`).join('');
 
 // aparecer al hacer scroll
